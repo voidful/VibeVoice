@@ -47,6 +47,8 @@
 
 </div>
 
+For a transcription check, start with the [ASR materials](finetuning-asr) and a short recording you have permission to use. Compare the result with a verbatim transcript and mark omitted words separately from punctuation changes. For other tasks, choose a matching [demo](demo) and consult the [documentation](docs). [Project configuration](pyproject.toml)
+
 ## Overview
 
 VibeVoice is a **family of open-source frontier voice AI models** that includes both Text-to-Speech (TTS) and Automatic Speech Recognition (ASR) models. 
